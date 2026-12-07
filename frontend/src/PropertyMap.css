@@ -1,0 +1,185 @@
+.property-map-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.map-coords-notice {
+  margin: 0;
+  padding: 11px 16px;
+  border-radius: 10px;
+  background: #f7f5f0;
+  border: 1px solid #e6dccb;
+  color: #5b4a32;
+  font-size: 13px;
+}
+
+.property-map-stage {
+  position: relative;
+  width: 100%;
+  height: 540px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e4e8eb;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.06);
+}
+
+.property-map-canvas {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.sapphire-price-marker-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.sapphire-price-marker {
+  background: #ffffff;
+  color: #153d53;
+  border: 1px solid #d5dce0;
+  border-radius: 20px;
+  padding: 6px 11px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s, color 0.15s;
+}
+
+.sapphire-price-marker:hover,
+.sapphire-price-marker.active {
+  background: #153d53;
+  color: #ffffff;
+  border-color: #153d53;
+  transform: scale(1.06);
+}
+
+.map-preview-card {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  z-index: 500;
+  width: 320px;
+  max-width: calc(100% - 40px);
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  border: 1px solid #e4e8eb;
+}
+
+.map-preview-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.92);
+  color: #183747;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-preview-image {
+  height: 155px;
+  background: #e8ecee;
+}
+
+.map-preview-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.map-preview-body {
+  padding: 14px 16px;
+}
+
+.map-preview-type {
+  display: inline-block;
+  text-transform: capitalize;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #967448;
+  margin-bottom: 4px;
+}
+
+.map-preview-body h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #183747;
+}
+
+.map-preview-location {
+  margin: 4px 0 12px;
+  font-size: 12px;
+  color: #77868e;
+}
+
+.map-preview-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.map-preview-price strong {
+  font-size: 15px;
+  color: #183747;
+}
+
+.map-preview-price span {
+  font-size: 12px;
+  color: #77868e;
+}
+
+.map-preview-link {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #c49b64;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.map-preview-link:hover {
+  background: #a97e48;
+}
+
+@media (max-width: 600px) {
+  .property-map-stage {
+    height: 440px;
+  }
+
+  .map-preview-card {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    max-width: none;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+  }
+
+  .map-preview-image {
+    height: auto;
+    min-height: 120px;
+  }
+
+  .map-preview-body {
+    padding: 12px;
+  }
+}

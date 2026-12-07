@@ -1,0 +1,594 @@
+.details-page {
+    min-height: 100vh;
+    background: #fff;
+    color: #183747;
+}
+
+.details-navbar {
+    height: 78px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.details-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav-pill-link,
+.nav-pill-button {
+    background: #ffffff;
+    color: #263c4a;
+    border: 1px solid #e4e8eb;
+    border-radius: 30px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-pill-link:hover,
+.nav-pill-button:hover {
+    border-color: #c49b64;
+    color: #967448;
+}
+
+.back-button {
+    color: #967448;
+    border: 1px solid #d8c5a8;
+    border-radius: 30px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.details-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 55px 25px 90px;
+}
+
+.details-heading {
+    margin-bottom: 25px;
+}
+
+.details-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 42px);
+    margin: 12px 0;
+}
+
+.details-heading p {
+    color: #77868e;
+    font-size: 14px;
+}
+
+.details-subtitle {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    align-items: center;
+}
+
+.details-gallery {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.details-gallery--single {
+    grid-template-columns: 1fr;
+}
+
+.details-gallery--two {
+    grid-template-columns: 1.4fr 1fr;
+}
+
+.details-gallery--two .gallery-side {
+    grid-template-rows: 1fr;
+}
+
+.gallery-main {
+    min-height: 0;
+    overflow: hidden;
+}
+
+.gallery-main img,
+.gallery-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-side {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 12px;
+    min-height: 0;
+}
+
+.details-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(260px, 0.8fr);
+    gap: 55px;
+    margin-top: 45px;
+}
+
+.details-information h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.details-information p {
+    color: #78878e;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.details-information hr {
+    border: none;
+    border-top: 1px solid #e9edef;
+    margin: 30px 0;
+}
+
+.details-overview p {
+    margin-top: 8px;
+}
+
+.amenity-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    color: #52616b;
+    font-size: 14px;
+}
+
+.booking-card {
+    align-self: start;
+    padding: 28px;
+    border: 1px solid #e4e8eb;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 25px;
+}
+
+.booking-price strong {
+    font-size: 27px;
+    color: #183747;
+}
+
+.booking-price span {
+    color: #77868e;
+    font-size: 14px;
+}
+
+.booking-form {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-dates-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #d5dce0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.booking-field {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.booking-dates-grid .booking-field:first-child {
+    border-right: 1px solid #d5dce0;
+}
+
+.booking-field-guests {
+    border: 1px solid #d5dce0;
+    border-radius: 10px;
+}
+
+.booking-field label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.9px;
+    color: #233d4b;
+}
+
+.booking-field input,
+.booking-field select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #183747;
+    font-size: 13px;
+}
+
+.availability-status {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #f5f7f8;
+    color: #52616b;
+}
+
+.availability-ok {
+    background: #ecfdf3;
+    color: #027a48;
+}
+
+.availability-unavailable {
+    background: #fef3f2;
+    color: #b42318;
+}
+
+.booking-breakdown {
+    border-top: 1px solid #edf0f2;
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+    color: #52616b;
+}
+
+.breakdown-row,
+.breakdown-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.breakdown-total {
+    border-top: 1px solid #edf0f2;
+    padding-top: 10px;
+    font-size: 15px;
+    color: #183747;
+}
+
+.booking-error {
+    margin: 0;
+    font-size: 12px;
+    color: #b42318;
+    background: #fef3f2;
+    border: 1px solid #fecdca;
+    border-radius: 8px;
+    padding: 9px 11px;
+}
+
+.booking-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #c49b64;
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.booking-button:hover:not(:disabled) {
+    background: #a97e48;
+}
+
+.booking-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.booking-confirmed {
+    margin-top: 18px;
+    padding: 18px;
+    border-radius: 12px;
+    background: #ecfdf3;
+    border: 1px solid #abefc6;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.booking-confirmed h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #067647;
+}
+
+.booking-confirmed p {
+    margin: 0;
+    font-size: 13px;
+    color: #183747;
+}
+
+.booking-confirmed-total {
+    font-weight: 700;
+}
+
+.booking-link-button {
+    margin-top: 6px;
+    text-align: center;
+    padding: 11px;
+    border-radius: 8px;
+    background: #153d53;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.booking-secondary-button {
+    padding: 9px;
+    border-radius: 8px;
+    border: 1px solid #d5dce0;
+    background: #ffffff;
+    color: #263c4a;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.booking-footer {
+    font-size: 12px;
+    color: #89949a;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.details-message {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 750px) {
+    .details-navbar {
+        height: auto;
+        padding: 14px 5%;
+        gap: 10px;
+    }
+
+    .details-container {
+        padding: 35px 5%;
+    }
+
+    .details-gallery {
+        height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-main {
+        height: 260px;
+    }
+
+    .gallery-side {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 120px;
+    }
+
+    .details-gallery--two .gallery-side {
+        grid-template-columns: 1fr;
+        grid-template-rows: 180px;
+    }
+
+    .details-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .booking-card {
+        position: static;
+    }
+
+    .amenity-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.reviews-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.reviews-header h2 {
+    margin: 0;
+}
+
+.review-eligibility-note {
+    margin: 0;
+    padding: 12px 15px;
+    border-radius: 10px;
+    background: #f7f5f0;
+    color: #5b4a32;
+    font-size: 13px;
+}
+
+.review-signin-link {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #967448;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.review-form {
+    border: 1px solid #e4e8eb;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #ffffff;
+}
+
+.review-form h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #183747;
+}
+
+.star-rating-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.star-button {
+    background: transparent;
+    border: 1px solid #e4e8eb;
+    border-radius: 8px;
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+    color: #cbd5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.star-button.active {
+    color: #c49b64;
+    border-color: #c49b64;
+    background: #fdf9f2;
+}
+
+.star-rating-label {
+    margin-left: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #52616b;
+}
+
+.review-form textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dce2e6;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #172b3a;
+    resize: vertical;
+}
+
+.review-form textarea:focus {
+    outline: none;
+    border-color: #c49b64;
+}
+
+.review-error {
+    margin: 0;
+    color: #b42318;
+    background: #fef3f2;
+    border: 1px solid #fecdca;
+    border-radius: 8px;
+    padding: 9px 11px;
+    font-size: 13px;
+}
+
+.review-success {
+    margin: 0;
+    color: #067647;
+    background: #ecfdf3;
+    border: 1px solid #abefc6;
+    border-radius: 8px;
+    padding: 9px 11px;
+    font-size: 13px;
+}
+
+.review-submit-button {
+    align-self: flex-start;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #c49b64;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.review-submit-button:hover:not(:disabled) {
+    background: #a97e48;
+}
+
+.review-submit-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.reviews-empty {
+    margin: 0;
+    color: #77868e;
+    font-size: 14px;
+}
+
+.reviews-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.review-card {
+    border: 1px solid #edf0f2;
+    border-radius: 12px;
+    padding: 16px;
+    background: #ffffff;
+}
+
+.review-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.review-card-top strong {
+    font-size: 14px;
+    color: #183747;
+}
+
+.review-stars {
+    color: #c49b64;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.review-date {
+    margin: 4px 0 10px;
+    font-size: 12px;
+    color: #89949a;
+}
+
+.review-comment {
+    margin: 0;
+    font-size: 14px;
+    color: #52616b;
+    line-height: 1.6;
+}
+
+@media (max-width: 750px) {
+    .reviews-list {
+        grid-template-columns: 1fr;
+    }
+}
